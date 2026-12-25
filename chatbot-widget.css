@@ -3,31 +3,26 @@
       font-family: Arial, sans-serif;
     }
  #chatbot-toggle {
-  position: fixed;
-  bottom: 20px;
-  right: 480px;
-  width: 70px; /* smaller width */
-  height: 60px;
-  background-color: #20c2f2;
-  border-radius: 50%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 0;
-  overflow: visible; /* allows icon to overflow if needed */
-  z-index: 2147483646;
-  border: none;
-}
-
-#icon-img {
-  width: 45px;
-  height: 45px;
-  display: block;
-  flex-shrink: 0; /* Prevent shrinking */
-  object-fit: contain; /* Ensures full image stays visible */
-  pointer-events: none; /* Allows button to stay clickable even if image overflows */
-}
-
+      position: fixed;
+      bottom: 20px;
+      right: 480px;
+      background-color:#20c2f2;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      width: 70px;
+      height: 70px;
+      font-size: 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      z-index: 1;
+    }
+     #icon-img{
+       width: 45px;
+      height: 45px;
+     }
     #chat-widget {
       position: fixed;
       bottom: 20px;
@@ -40,7 +35,6 @@
       display: flex;
       flex-direction: column;
       overflow: hidden;
-      z-index:2147483647;
     }
     
     #chatbox {
@@ -322,38 +316,18 @@ a:hover {
 .tour-booking a:hover {
   text-decoration: underline;
 }
-/* TOUR BOOKING PANEL */
 #calendly-widget-container {
-    position: fixed !important;
-    right: 20px !important;
-    bottom: 20px !important;
-
-    width: 425px !important;
-    height: 450px !important;
-    max-height: 450px !important;
-
-    background: #fff !important;
-    border-radius: 12px !important;
-
-    overflow: hidden !important;
-
-    z-index: 2147483647 !important;
-}
-
-/* BOOKING IFRAME */
-#calendly-widget-container iframe {
-    display: block !important;
-
-    width: 100% !important;
-    height: 100% !important;
-    min-height: 450px !important;
-
-    border: none !important;
-    margin: 0 !important;
-    padding: 0 !important;
+  position: fixed;
+  bottom: 45px;
+  right: -15px;
+  width: 425px; /* Increased width */
+  height: 450px; /* Adjusted height to make it square */
+  z-index: 100;
+  display: none;
+  overflow: auto;
 }
 #back-to-chatbot {
-   position: absolute;
+   position: relative;
   top: 30px;
   right: 0px;
   z-index: 105;
@@ -367,30 +341,34 @@ a:hover {
 }
 
 
-
+#NSSHfWptfupkUZRjpAgR_1719878735200 {
+  width: 100%; /* Make iframe take full width of the container */
+  height: 100%; /* Make iframe take full height of the container */
+  border: none;
+  overflow: hidden;
+}
 #loc{
   position:fixed;
   bottom:420px;
   right:20px;
   color: white; /* Set the text color */
-  background-color:green!important ;
+  background-color:green ;
   padding: 16px; /* Add some padding for a nicer look */
   font-weight: bold; /* Make the text bold */
   border: 2px solid #FFFFFF;
   border:5px solid black;
-  border-bottom-left-radius: 0!important; /* No rounding on top */
-  border-bottom-right-radius: 0!important; /* No rounding on top */
-  border-top-left-radius: 10px!important; /* Rounded at the bottom */
-  border-top-right-radius: 10px!important; /* Rounded at the bottom */
-  width:425px;
+  border-bottom-left-radius: 0; /* No rounding on top */
+  border-bottom-right-radius: 0; /* No rounding on top */
+  border-top-left-radius: 10px; /* Rounded at the bottom */
+  border-top-right-radius: 10px; /* Rounded at the bottom */
+  width:385px;
   text-align:center;
-  z-index:2147483647;
 }
 .location-button {
   font-size:50px;
   height: 210px;
   width: 425px;
-  background-color: #20c2f2 !important; /* Example background color */
+  background-color: #20c2f2; /* Example background color */
   color: white;
   cursor: pointer;
   display: flex;
@@ -399,24 +377,25 @@ a:hover {
   position:fixed;
   right:20px;
   font-weight:bold;
-  border-left: 5px solid black !important; /* White outline on the left */
-  border-right: 5px solid black !important; /* White outline on the right */
-  border-bottom:2px solid black !important;
-  border-top:5px solid black !important;
-  z-index:2147483647;
+  border-left: 5px solid black; /* White outline on the left */
+  border-right: 5px solid black; /* White outline on the right */
+  border-bottom:2px solid black;
+  border-top:5px solid black;
 }
 #btn1{
   position:fixed;
   bottom:230px;
-  border-bottom-left-radius: 10px !important;
-  border-bottom-right-radius: 10px !important;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  border-bottom:none;
+  border-radius:0;
 }
 #btn2{
   position:fixed;
   bottom:20px;
-  border-bottom-left-radius: 10px !important;
-  border-bottom-right-radius: 10px !important;
-  
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  color:white;
 }
 /* Your existing CSS here */
 
@@ -425,4 +404,14 @@ a:hover {
     position:fixed;
     bottom:50px;
   }
+ #chatbot-toggle{
+    right:0px;
+  }
+  #calendly-widget-container {
+  transform:scale(0.8)
+   }
+}
+
+#link{
+  color:white;
 }
